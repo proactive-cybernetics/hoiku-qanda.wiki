@@ -11,9 +11,13 @@
 ### 質問と回答、ユーザーによるコンテンツ評価
 
 質問と回答の仕組みは [スタック・オーバーフロー](https://ja.stackoverflow.com/) を参考にする。
+主に参考にしたいのは質問者と回答者への報酬のあり方についての考え方。
 
 参考 : Stack Overflow (スタックオーバーフロー) の信用度システムと質問の仕方
 http://maxfie1d.hatenablog.com/entry/2018/01/10/105137
+
+参考2 : プログラマー向けQAサイトにおける質問形式に関する研究
+http://www.slis.tsukuba.ac.jp/~satoh.tetsuji.gf/B_Kosegawa.pdf
 
 質問と回答のそれぞれにモデレーション (高評価、低評価の投票) がつく。
 
