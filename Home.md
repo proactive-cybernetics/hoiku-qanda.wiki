@@ -100,5 +100,10 @@ http://www.slis.tsukuba.ac.jp/~satoh.tetsuji.gf/B_Kosegawa.pdf
 
 ## データベース設計
 
-E-R図 (作成中)
+E-R図
 https://www.lucidchart.com/invitations/accept/ed913db5-5c77-485b-8320-b975dfa9c256
+
+## ビュー設計
+
+サイトマップ
+https://www.lucidchart.com/invitations/accept/bfe8e6a2-0bc8-442b-bf87-d30f6e405ca0
